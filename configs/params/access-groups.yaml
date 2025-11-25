@@ -1,0 +1,7 @@
+roles:
+  ingestion:
+    - sa:run-jobs-sa@sonorous-hangar-340803.iam.gserviceaccount.com
+  read_only:
+    - group:data-readers@example.com
+  admin:
+    - group:platform-admins@example.com

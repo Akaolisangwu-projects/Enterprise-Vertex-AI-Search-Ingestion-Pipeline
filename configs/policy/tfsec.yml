@@ -1,0 +1,10 @@
+exclude:
+  - "google-compute-enable-serial-port"
+  - "google-compute-metadata-server-default"
+severity_overrides:
+  CRITICAL: fail
+  HIGH: fail
+  MEDIUM: warn
+criteria:
+  fail_on_unencrypted_storage: true
+  fail_on_public_bucket: true

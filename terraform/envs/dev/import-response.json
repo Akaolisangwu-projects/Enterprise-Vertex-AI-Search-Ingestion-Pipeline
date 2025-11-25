@@ -1,0 +1,6 @@
+{
+  "name": "projects/778667488963/locations/global/collections/default_collection/dataStores/retail-search-ds-2025-11-10-v1/branches/0/operations/import-documents-9258440575408810144",
+  "metadata": {
+    "@type": "type.googleapis.com/google.cloud.discoveryengine.v1.ImportDocumentsMetadata"
+  }
+}

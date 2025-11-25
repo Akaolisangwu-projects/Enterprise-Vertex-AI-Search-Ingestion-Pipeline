@@ -1,0 +1,14 @@
+env: dev
+
+gcp:
+  project_id: "sonorous-hangar-340803"
+  region: "us-central1"
+  location: "global"
+
+storage:
+  raw_bucket: "${project_id}-raw"
+  processed_bucket: "${project_id}-processed"
+
+runtime:
+  image_repo: "${region}-docker.pkg.dev/${project_id}/connectors"
+  scheduler_cron: "0 * * * *" # hourly

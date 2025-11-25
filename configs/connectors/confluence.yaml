@@ -1,0 +1,9 @@
+source: confluence
+base_url: "https://cwiki.apache.org/confluence"
+crawl:
+  mode: html
+  paths:
+    - "/display"
+schema:
+  id: "title"
+  text_fields: ["title", "content"]

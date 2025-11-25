@@ -1,0 +1,15 @@
+{
+  "name": "projects/778667488963/locations/global/collections/default_collection/dataStores/retail-search-ds-2025-11-10-v1/branches/0/operations/import-documents-9258440575408810144",
+  "metadata": {
+    "@type": "type.googleapis.com/google.cloud.discoveryengine.v1.ImportDocumentsMetadata",
+    "createTime": "2025-11-13T17:28:18.727294Z",
+    "updateTime": "2025-11-13T17:28:20.591579Z"
+  },
+  "done": true,
+  "response": {
+    "@type": "type.googleapis.com/google.cloud.discoveryengine.v1.ImportDocumentsResponse",
+    "errorConfig": {
+      "gcsPrefix": "gs://778667488963_us_central1_import_custom/errors9258440575408808698"
+    }
+  }
+}

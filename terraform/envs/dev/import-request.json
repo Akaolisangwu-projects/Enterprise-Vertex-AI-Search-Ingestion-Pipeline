@@ -1,0 +1,7 @@
+{
+  "gcsSource": {
+    "inputUris": ["gs://sonorous-hangar-340803-processed/processed/20251113-122805/*.ndjson"],
+    "dataSchema": "custom"
+  },
+  "idField": "id"
+}

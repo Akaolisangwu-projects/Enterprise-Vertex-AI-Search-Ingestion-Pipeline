@@ -1,0 +1,9 @@
+source: jira
+base_url: "https://issues.apache.org/jira"
+crawl:
+  mode: api
+  object: issues
+  limit: 200
+schema:
+  id: "key"
+  text_fields: ["fields.summary", "fields.description"]

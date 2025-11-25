@@ -1,0 +1,10 @@
+source: bitbucket
+base_url: "https://bitbucket.org"
+crawl:
+  mode: api
+  object: repos
+  org: "apache"
+  limit: 50
+schema:
+  id: "full_name"
+  text_fields: ["description", "owner.display_name"]

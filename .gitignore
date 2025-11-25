@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!terraform.tfvars.example
+
+# Local evidence / temp / logs
+evidence-*/
+tmp/
+*.log
+
+# Gcloud / auth
+*.json
+!configs/discovery-engine/document-schema.json
+!configs/samples/doc-batch.ndjson
+!configs/samples/query.json
+
+# Node / NPM (if ever added)
+node_modules/
+dist/

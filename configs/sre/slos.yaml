@@ -1,0 +1,13 @@
+slos:
+  availability:
+    target: 99.9%
+    window: 30d
+
+  freshness:
+    target: "90% documents < 24h old"
+
+  pipeline_success:
+    target: 99%
+
+  search_latency:
+    p95: "500ms"

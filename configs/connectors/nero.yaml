@@ -1,0 +1,7 @@
+source: nero
+base_url: "https://example-retail-internal-api.fake"
+crawl:
+  mode: simulation
+schema:
+  id: "doc_id"
+  text_fields: ["title", "body"]

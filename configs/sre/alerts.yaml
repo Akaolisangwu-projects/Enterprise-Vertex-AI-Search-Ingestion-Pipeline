@@ -1,0 +1,12 @@
+alerts:
+  - name: ingestion-failure
+    condition: "pipeline_success < 0.99 for 30m"
+    severity: high
+
+  - name: data-freshness-slo
+    condition: "freshness < 90% for 6h"
+    severity: medium
+
+  - name: search-latency
+    condition: "p95 > 500ms for 15m"
+    severity: medium

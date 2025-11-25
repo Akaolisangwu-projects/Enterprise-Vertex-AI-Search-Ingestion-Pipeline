@@ -1,0 +1,16 @@
+required_fields:
+  - id
+  - content
+  - source
+
+allowed_sources:
+  - jira
+  - confluence
+  - bitbucket
+  - nero
+
+max_record_size_bytes: 50000
+
+reject_if:
+  contains_pii: true
+  empty_content: true
